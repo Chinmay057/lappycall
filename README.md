@@ -128,8 +128,8 @@ Example JSON payload sent from Android to PC when a call rings:
 ```json
 {
   "type": "incoming_call",
-  "name": "Janhavi",
-  "number": "+91 98765 43210",
+  "name": "CHinmay",
+  "number": "+91 992xx xxxxx",
   "timestamp": "2026-06-13T19:40:15"
 }
 ```
