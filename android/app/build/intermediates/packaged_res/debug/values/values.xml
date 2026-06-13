@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lappycall</string>
+    <style name="Theme.Lappycall" parent="android:Theme.Material.NoActionBar">
+        
+    </style>
+</resources>

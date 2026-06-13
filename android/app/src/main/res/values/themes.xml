@@ -1,0 +1,5 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.Lappycall" parent="android:Theme.Material.NoActionBar">
+        <!-- Customize your theme here. -->
+    </style>
+</resources>
